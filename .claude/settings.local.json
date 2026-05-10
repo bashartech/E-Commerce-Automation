@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"from app.agents.ecommerce_agent import ecommerce_agent; print\\('Agent imported successfully'\\)\".)",
+      "Bash(python -c \"from app.database import Base, engine; Base.metadata.create_all\\(bind=engine\\); print\\('Database tables created successfully!'\\)\")",
+      "Bash(alembic upgrade *)"
+    ]
+  }
+}
